@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "name": "Bharat Nage",
+    "role": "DevOps Engineer",
+    "skills": [
+      "Python",
+      "Linux",
+      "Git",
+      "Flask",
+      "MongoDB"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Alice Johnson",
+    "role": "Cloud Architect",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Rahul Sharma",
+    "role": "Backend Developer",
+    "skills": [
+      "Python",
+      "Flask",
+      "REST APIs",
+      "MongoDB Atlas"
+    ]
+  }
+]
